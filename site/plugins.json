@@ -1,0 +1,84 @@
+[
+  {
+    "name": "landmines",
+    "repo": "dhondooo/landmines",
+    "version": "v1.0.0",
+    "category": "Field notes",
+    "icon": "flag",
+    "tagline": "Verified traps where the error message names the wrong cause, one skill per tool.",
+    "skills": [
+      ["expo-and-eas", "EAS CLI, native folders vs config, SDK upgrades, Metro, OTA runtime versions"],
+      ["react-native-devices-and-simulators", "idb and adb automation, Xcode upgrades, device-only runtime traps"],
+      ["sentry", "EU region source maps, tracesSampleRate 0, native crashes and beforeSend"],
+      ["app-store-release", "Play tester rules, Apple review rules, keeping disclosures true"],
+      ["supabase-and-firebase", "RLS policies that silently do nothing, undeployed rules"],
+      ["prisma-and-postgres", "Migrations, enums, timestamps, keyset pagination, PgBouncer"],
+      ["aws", "STS key types, Lambda and S3 permissions, GitHub OIDC's two errors"],
+      ["cloudflare", "Email obfuscation vs CSP, [skip ci] on Pages, zero-build docs"],
+      ["deno-deploy", "The 1% free-tier cap, edge timeouts, cron names"],
+      ["github-actions-and-ci", "Heredocs, action runtimes, Turbo env, Android builds, gitleaks"],
+      ["docker-images", "Image size, missing modules, the Prisma engine, proving an image starts"],
+      ["node-and-typescript", "node --test, TypeScript 6, ESLint flat config, dates, middleware paths"],
+      ["shell-and-cli", "BSD sed, zsh word splitting, nvm in tool shells, zip exit codes"],
+      ["record-a-landmine", "The bar and format for adding your own"]
+    ]
+  },
+  {
+    "name": "tests-that-prove",
+    "repo": "dhondooo/tests-that-prove",
+    "version": "v1.0.0",
+    "category": "Testing",
+    "icon": "check",
+    "tagline": "Close out a change properly, and spot the green tests that prove nothing.",
+    "skills": [
+      ["close-out-a-change", "Mutate every rule, run twice against one database, report what was skipped"],
+      ["tests-that-prove-nothing", "Fixtures that cannot reach the case, fakes that share the bug, races in one process"]
+    ]
+  },
+  {
+    "name": "agent-guardrails",
+    "repo": "dhondooo/agent-guardrails",
+    "version": "v1.0.0",
+    "category": "AI agents",
+    "icon": "shield",
+    "tagline": "Building an LLM agent that messages real customers: rules in code, and evals that decide.",
+    "skills": [
+      ["customer-facing-agent-guardrails", "What goes in code, one pipeline for production and evals, sending rules"],
+      ["agent-evals", "Scenarios, must-never gates, a cross-family judge, comparing models and vendors"]
+    ]
+  },
+  {
+    "name": "non-developer-mode",
+    "repo": "dhondooo/non-developer-mode",
+    "version": "v1.0.0",
+    "category": "Teams",
+    "icon": "people",
+    "tagline": "Let teammates who do not code use Claude Code in your repo without breaking anything.",
+    "skills": [
+      ["set-up-for-non-developers", "Writes /setup, /start, a CLAUDE.md section and permission rules"]
+    ]
+  },
+  {
+    "name": "mcp-sync",
+    "repo": "dhondooo/mcp-sync",
+    "version": "v1.0.0",
+    "category": "Tooling",
+    "icon": "sync",
+    "tagline": "Keep OpenCode's MCP servers in step with Claude Code's .mcp.json.",
+    "skills": [
+      ["sync-mcp-to-opencode", "A tested generator with --check for CI, and the OpenCode MCP failures that look like broken config"]
+    ]
+  },
+  {
+    "name": "progressive-claude-md",
+    "repo": "dhondooo/claude-md-progressive-disclosure",
+    "version": "v1.0.0",
+    "category": "Context",
+    "icon": "layers",
+    "tagline": "Shrink a large CLAUDE.md into layers, verified lossless, and measure whether the skills fire.",
+    "skills": [
+      ["restructure-claude-md", "Keep high-stakes rules resident, move the rest into skills, prove nothing was lost"],
+      ["measure-skill-routing", "Fresh headless sessions, a real hit rate and the cost of a miss"]
+    ]
+  }
+]

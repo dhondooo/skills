@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dhondooo Skills</title>
+  <meta name="description" content="Skills and plugins for Claude Code and other coding agents, each written from something actually hit and verified.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-cluster">
+        <a href="/" class="brand-mark" aria-label="Dhondooo Skills home">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/>
+          </svg>
+        </a>
+        <span class="brand-name">dhondooo.skills</span>
+      </div>
+      <nav class="masthead-links">
+        <a href="https://apps.dhondooo.com">Apps</a>
+        <a href="https://github.com/dhondooo/skills">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <section class="editorial-hero">
+      <h1 class="hero-title">Skills Directory</h1>
+      <p class="hero-lead">
+        6 plugins, 22 skills for Claude Code and other coding agents. Each one was written from
+        something actually hit and verified, not from documentation.
+      </p>
+      <div class="install install-all">
+        <p class="install-label">Every plugin from one place</p>
+        <div class="cmd"><code>/plugin marketplace add dhondooo/skills</code><button type="button" class="copy" data-copy="/plugin marketplace add dhondooo/skills" aria-label="Copy: add the dhondooo skills catalogue"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" /><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" /></svg><span>Copy</span></button></div>
+        <div class="cmd"><code>/plugin install landmines@dhondooo-skills</code><button type="button" class="copy" data-copy="/plugin install landmines@dhondooo-skills" aria-label="Copy: install landmines from the catalogue"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" /><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" /></svg><span>Copy</span></button></div>
+      </div>
+    </section>
+
+    <div class="apps-grid" aria-label="Plugins">
+      <article class="app-card" id="landmines">
+        <div class="card-head">
+          <div class="card-identity">
+            <span class="card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4" /><path d="M5 4h11l-2 4 2 4H5" fill="#fca5a5" /></svg></span>
+            <div class="card-titles">
+              <div class="card-title-row">
+                <h2 class="card-title">landmines</h2>
+                <span class="card-version">v1.0.0</span>
+              </div>
+              <span class="card-category">Field notes</span>
+            </div>
+          </div>
+        </div>
+        <p class="card-tagline">Verified traps where the error message names the wrong cause, one skill per tool.</p>
+        <details class="skills">
+          <summary>14 skills</summary>
+          <ul><li><span class="skill-name">expo-and-eas</span><span class="skill-sum">EAS CLI, native folders vs config, SDK upgrades, Metro, OTA runtime versions</span></li><li><span class="skill-name">react-native-devices-and-simulators</span><span class="skill-sum">idb and adb automation, Xcode upgrades, device-only runtime traps</span></li><li><span class="skill-name">sentry</span><span class="skill-sum">EU region source maps, tracesSampleRate 0, native crashes and beforeSend</span></li><li><span class="skill-name">app-store-release</span><span class="skill-sum">Play tester rules, Apple review rules, keeping disclosures true</span></li><li><span class="skill-name">supabase-and-firebase</span><span class="skill-sum">RLS policies that silently do nothing, undeployed rules</span></li><li><span class="skill-name">prisma-and-postgres</span><span class="skill-sum">Migrations, enums, timestamps, keyset pagination, PgBouncer</span></li><li><span class="skill-name">aws</span><span class="skill-sum">STS key types, Lambda and S3 permissions, GitHub OIDC&#x27;s two errors</span></li><li><span class="skill-name">cloudflare</span><span class="skill-sum">Email obfuscation vs CSP, [skip ci] on Pages, zero-build docs</span></li><li><span class="skill-name">deno-deploy</span><span class="skill-sum">The 1% free-tier cap, edge timeouts, cron names</span></li><li><span class="skill-name">github-actions-and-ci</span><span class="skill-sum">Heredocs, action runtimes, Turbo env, Android builds, gitleaks</span></li><li><span class="skill-name">docker-images</span><span class="skill-sum">Image size, missing modules, the Prisma engine, proving an image starts</span></li><li><span class="skill-name">node-and-typescript</span><span class="skill-sum">node --test, TypeScript 6, ESLint flat config, dates, middleware paths</span></li><li><span class="skill-name">shell-and-cli</span><span class="skill-sum">BSD sed, zsh word splitting, nvm in tool shells, zip exit codes</span></li><li><span class="skill-name">record-a-landmine</span><span class="skill-sum">The bar and format for adding your own</span></li></ul>
+        </details>
+        <div class="install">
+          <div class="cmd"><code>/plugin marketplace add dhondooo/landmines</code><button type="button" class="copy" data-copy="/plugin marketplace add dhondooo/landmines" aria-label="Copy: add the landmines marketplace"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" /><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" /></svg><span>Copy</span></button></div>
+          <div class="cmd"><code>/plugin install landmines@dhondooo-landmines</code><button type="button" class="copy" data-copy="/plugin install landmines@dhondooo-landmines" aria-label="Copy: install landmines"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" /><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" /></svg><span>Copy</span></button></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-tech">Claude Code and any SKILL.md agent</span>
+          <nav class="card-links"><a href="https://github.com/dhondooo/landmines">Source</a></nav>
+        </div>
+      </article>
+      <article class="app-card" id="tests-that-prove">
+        <div class="card-head">
+          <div class="card-identity">
+            <span class="card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" fill="#86efac" /><path d="M8 12.5l2.5 2.5L16 9" /></svg></span>
+            <div class="card-titles">
+              <div class="card-title-row">
+                <h2 class="card-title">tests-that-prove</h2>
+                <span class="card-version">v1.0.0</span>
+              </div>
+              <span class="card-category">Testing</span>
+            </div>
+          </div>
+        </div>
+        <p class="card-tagline">Close out a change properly, and spot the green tests that prove nothing.</p>
+        <details class="skills">
+          <summary>2 skills</summary>
+          <ul><li><span class="skill-name">close-out-a-change</span><span class="skill-sum">Mutate every rule, run twice against one database, report what was skipped</span></li><li><span class="skill-name">tests-that-prove-nothing</span><span class="skill-sum">Fixtures that cannot reach the case, fakes that share the bug, races in one process</span></li></ul>
+        </details>
+        <div class="install">
+          <div class="cmd"><code>/plugin marketplace add dhondooo/tests-that-prove</code><button type="button" class="copy" data-copy="/plugin marketplace add dhondooo/tests-that-prove" aria-label="Copy: add the tests-that-prove marketplace"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" /><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" /></svg><span>Copy</span></button></div>
+          <div class="cmd"><code>/plugin install tests-that-prove@dhondooo-tests-that-prove</code><button type="button" class="copy" data-copy="/plugin install tests-that-prove@dhondooo-tests-that-prove" aria-label="Copy: install tests-that-prove"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" /><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" /></svg><span>Copy</span></button></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-tech">Claude Code and any SKILL.md agent</span>
+          <nav class="card-links"><a href="https://github.com/dhondooo/tests-that-prove">Source</a></nav>
+        </div>
+      </article>
+      <article class="app-card" id="agent-guardrails">
+        <div class="card-head">
+          <div class="card-identity">
+            <span class="card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.5 8-8 9-4.5-1-8-4.5-8-9V6z" fill="#93c5fd" /><path d="M9 12h6" /></svg></span>
+            <div class="card-titles">
+              <div class="card-title-row">
+                <h2 class="card-title">agent-guardrails</h2>
+                <span class="card-version">v1.0.0</span>
+              </div>
+              <span class="card-category">AI agents</span>
+            </div>
+          </div>
+        </div>
+        <p class="card-tagline">Building an LLM agent that messages real customers: rules in code, and evals that decide.</p>
+        <details class="skills">
+          <summary>2 skills</summary>
+          <ul><li><span class="skill-name">customer-facing-agent-guardrails</span><span class="skill-sum">What goes in code, one pipeline for production and evals, sending rules</span></li><li><span class="skill-name">agent-evals</span><span class="skill-sum">Scenarios, must-never gates, a cross-family judge, comparing models and vendors</span></li></ul>
+        </details>
+        <div class="install">
+          <div class="cmd"><code>/plugin marketplace add dhondooo/agent-guardrails</code><button type="button" class="copy" data-copy="/plugin marketplace add dhondooo/agent-guardrails" aria-label="Copy: add the agent-guardrails marketplace"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" /><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" /></svg><span>Copy</span></button></div>
+          <div class="cmd"><code>/plugin install agent-guardrails@dhondooo-agent-guardrails</code><button type="button" class="copy" data-copy="/plugin install agent-guardrails@dhondooo-agent-guardrails" aria-label="Copy: install agent-guardrails"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" /><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" /></svg><span>Copy</span></button></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-tech">Claude Code and any SKILL.md agent</span>
+          <nav class="card-links"><a href="https://github.com/dhondooo/agent-guardrails">Source</a></nav>
+        </div>
+      </article>
+      <article class="app-card" id="non-developer-mode">
+        <div class="card-head">
+          <div class="card-identity">
+            <span class="card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="3" fill="#fde047" /><circle cx="16.5" cy="10" r="2.5" /><path d="M3.5 19c.8-3 3-4.5 5.5-4.5s4.7 1.5 5.5 4.5" /><path d="M15 15c2.3 0 4.3 1.3 5 4" /></svg></span>
+            <div class="card-titles">
+              <div class="card-title-row">
+                <h2 class="card-title">non-developer-mode</h2>
+                <span class="card-version">v1.0.0</span>
+              </div>
+              <span class="card-category">Teams</span>
+            </div>
+          </div>
+        </div>
+        <p class="card-tagline">Let teammates who do not code use Claude Code in your repo without breaking anything.</p>
+        <details class="skills">
+          <summary>1 skill</summary>
+          <ul><li><span class="skill-name">set-up-for-non-developers</span><span class="skill-sum">Writes /setup, /start, a CLAUDE.md section and permission rules</span></li></ul>
+        </details>
+        <div class="install">
+          <div class="cmd"><code>/plugin marketplace add dhondooo/non-developer-mode</code><button type="button" class="copy" data-copy="/plugin marketplace add dhondooo/non-developer-mode" aria-label="Copy: add the non-developer-mode marketplace"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" /><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" /></svg><span>Copy</span></button></div>
+          <div class="cmd"><code>/plugin install non-developer-mode@dhondooo-non-developer-mode</code><button type="button" class="copy" data-copy="/plugin install non-developer-mode@dhondooo-non-developer-mode" aria-label="Copy: install non-developer-mode"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" /><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" /></svg><span>Copy</span></button></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-tech">Claude Code and any SKILL.md agent</span>
+          <nav class="card-links"><a href="https://github.com/dhondooo/non-developer-mode">Source</a></nav>
+        </div>
+      </article>
+      <article class="app-card" id="mcp-sync">
+        <div class="card-head">
+          <div class="card-identity">
+            <span class="card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 9" /><path d="M20 4v5h-5" /><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15" /><path d="M4 20v-5h5" /></svg></span>
+            <div class="card-titles">
+              <div class="card-title-row">
+                <h2 class="card-title">mcp-sync</h2>
+                <span class="card-version">v1.0.0</span>
+              </div>
+              <span class="card-category">Tooling</span>
+            </div>
+          </div>
+        </div>
+        <p class="card-tagline">Keep OpenCode&#x27;s MCP servers in step with Claude Code&#x27;s .mcp.json.</p>
+        <details class="skills">
+          <summary>1 skill</summary>
+          <ul><li><span class="skill-name">sync-mcp-to-opencode</span><span class="skill-sum">A tested generator with --check for CI, and the OpenCode MCP failures that look like broken config</span></li></ul>
+        </details>
+        <div class="install">
+          <div class="cmd"><code>/plugin marketplace add dhondooo/mcp-sync</code><button type="button" class="copy" data-copy="/plugin marketplace add dhondooo/mcp-sync" aria-label="Copy: add the mcp-sync marketplace"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" /><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" /></svg><span>Copy</span></button></div>
+          <div class="cmd"><code>/plugin install mcp-sync@dhondooo-mcp-sync</code><button type="button" class="copy" data-copy="/plugin install mcp-sync@dhondooo-mcp-sync" aria-label="Copy: install mcp-sync"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" /><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" /></svg><span>Copy</span></button></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-tech">Claude Code and any SKILL.md agent</span>
+          <nav class="card-links"><a href="https://github.com/dhondooo/mcp-sync">Source</a></nav>
+        </div>
+      </article>
+      <article class="app-card" id="progressive-claude-md">
+        <div class="card-head">
+          <div class="card-identity">
+            <span class="card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z" fill="#c4b5fd" /><path d="M3 13l9 5 9-5" /><path d="M3 17.5l9 5 9-5" /></svg></span>
+            <div class="card-titles">
+              <div class="card-title-row">
+                <h2 class="card-title">progressive-claude-md</h2>
+                <span class="card-version">v1.0.0</span>
+              </div>
+              <span class="card-category">Context</span>
+            </div>
+          </div>
+        </div>
+        <p class="card-tagline">Shrink a large CLAUDE.md into layers, verified lossless, and measure whether the skills fire.</p>
+        <details class="skills">
+          <summary>2 skills</summary>
+          <ul><li><span class="skill-name">restructure-claude-md</span><span class="skill-sum">Keep high-stakes rules resident, move the rest into skills, prove nothing was lost</span></li><li><span class="skill-name">measure-skill-routing</span><span class="skill-sum">Fresh headless sessions, a real hit rate and the cost of a miss</span></li></ul>
+        </details>
+        <div class="install">
+          <div class="cmd"><code>/plugin marketplace add dhondooo/claude-md-progressive-disclosure</code><button type="button" class="copy" data-copy="/plugin marketplace add dhondooo/claude-md-progressive-disclosure" aria-label="Copy: add the progressive-claude-md marketplace"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" /><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" /></svg><span>Copy</span></button></div>
+          <div class="cmd"><code>/plugin install progressive-claude-md@progressive-claude-md</code><button type="button" class="copy" data-copy="/plugin install progressive-claude-md@progressive-claude-md" aria-label="Copy: install progressive-claude-md"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" /><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" /></svg><span>Copy</span></button></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-tech">Claude Code and any SKILL.md agent</span>
+          <nav class="card-links"><a href="https://github.com/dhondooo/claude-md-progressive-disclosure">Source</a></nav>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <p>&copy; 2026 Dhondooo. MIT licensed. Free to use; if one helped and you feel like saying thanks, there's a
+      <a href="https://patreon.com/dhondooo">Patreon</a>. Entirely optional.</p>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
