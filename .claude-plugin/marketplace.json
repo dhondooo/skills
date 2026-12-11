@@ -5,54 +5,54 @@
   },
   "metadata": {
     "description": "Every plugin by dhondooo in one place. Each lives in its own repo; this catalogue installs any of them.",
-    "version": "2.0.0"
+    "version": "2.0.1"
   },
   "plugins": [
     {
       "name": "landmines",
       "source": {
-        "source": "github",
-        "repo": "dhondooo/landmines"
+        "source": "url",
+        "url": "https://github.com/dhondooo/landmines.git"
       },
       "description": "Verified traps where the error message names the wrong cause, one skill per tool: Expo/EAS, React Native devices, Sentry, app store release, Supabase/Firebase, Prisma/Postgres, AWS, Cloudflare, Deno Deploy, GitHub Actions, Docker images, Node/TypeScript, shell/CLI - plus a skill for recording your own."
     },
     {
       "name": "tests-that-prove",
       "source": {
-        "source": "github",
-        "repo": "dhondooo/tests-that-prove"
+        "source": "url",
+        "url": "https://github.com/dhondooo/tests-that-prove.git"
       },
       "description": "A close-out sequence for any change that adds behaviour (mutate every rule, run twice, update the docs, report honestly) and a catalogue of green tests that prove nothing, each found by mutation in a real codebase."
     },
     {
       "name": "agent-guardrails",
       "source": {
-        "source": "github",
-        "repo": "dhondooo/agent-guardrails"
+        "source": "url",
+        "url": "https://github.com/dhondooo/agent-guardrails.git"
       },
       "description": "Patterns for LLM agents that message real customers: rules enforced in code not prompts, one pipeline for production and evals, grounded numbers and names, sending rules, and a scenario-based eval suite with must-never gates and a cross-family judge."
     },
     {
       "name": "non-developer-mode",
       "source": {
-        "source": "github",
-        "repo": "dhondooo/non-developer-mode"
+        "source": "url",
+        "url": "https://github.com/dhondooo/non-developer-mode.git"
       },
       "description": "Set a repo up so teammates who do not code can use Claude Code safely: plain-language /setup and /start commands, a CLAUDE.md section for working with them, and permission rules that block edits to anything only a developer should touch."
     },
     {
       "name": "mcp-sync",
       "source": {
-        "source": "github",
-        "repo": "dhondooo/mcp-sync"
+        "source": "url",
+        "url": "https://github.com/dhondooo/mcp-sync.git"
       },
       "description": "Generate OpenCode's opencode.jsonc from Claude Code's .mcp.json so both load the same MCP servers, with a --check mode for CI and a --warm mode that avoids corrupting the npx cache. Standard-library Python, tested."
     },
     {
       "name": "progressive-claude-md",
       "source": {
-        "source": "github",
-        "repo": "dhondooo/claude-md-progressive-disclosure"
+        "source": "url",
+        "url": "https://github.com/dhondooo/claude-md-progressive-disclosure.git"
       },
       "description": "Restructure a large CLAUDE.md into resident rules, on-demand skills and references - verified lossless - and measure whether those skills actually fire on real prompts."
     }
