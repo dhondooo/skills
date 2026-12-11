@@ -47,13 +47,13 @@ def command(text, label):
             f'{COPY_ICON}<span>Copy</span></button></div>')
 
 
-def card(p):
+def card(p, n):
     marketplace = "dhondooo-" + p["name"] if p["name"] != "progressive-claude-md" else "progressive-claude-md"
     skills = "".join(f'<li><span class="skill-name">{e(n)}</span><span class="skill-sum">{e(s)}</span></li>'
                      for n, s in p["skills"])
     count = len(p["skills"])
     return f"""
-      <article class="app-card" id="{e(p['name'])}">
+      <article class="app-card" id="{e(p['name'])}" data-fig="fig. {n:02d}">
         <div class="card-head">
           <div class="card-identity">
             <span class="card-icon">{icon(p['icon'])}</span>
@@ -84,7 +84,7 @@ def card(p):
 
 def render(plugins):
     total = sum(len(p["skills"]) for p in plugins)
-    cards = "".join(card(p) for p in plugins)
+    cards = "".join(card(p, i + 1) for i, p in enumerate(plugins))
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -94,8 +94,9 @@ def render(plugins):
   <meta name="description" content="Skills and plugins for Claude Code and other coding agents, each written from something actually hit and verified.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=2">
+  <script src="/mode.js?v=2"></script>
 </head>
 <body>
   <header class="masthead">
@@ -110,19 +111,26 @@ def render(plugins):
       </div>
       <nav class="masthead-links">
         <a href="https://apps.dhondooo.com">Apps</a>
+        <a href="https://themes.dhondooo.com">Themes</a>
         <a href="https://github.com/dhondooo/skills">GitHub</a>
+        <button id="mode" class="mode" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="i-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="i-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
       </nav>
     </div>
   </header>
 
   <main class="page-container">
     <section class="editorial-hero">
+      <p class="kicker">Skills / catalogue</p>
       <h1 class="hero-title">Skills Directory</h1>
+      <p class="dim">{len(plugins)} plugins · {total} skills</p>
       <p class="hero-lead">
-        {len(plugins)} plugins, {total} skills for Claude Code and other coding agents. Each one was written from
+        Skills for Claude Code and other coding agents. Each one was written from
         something actually hit and verified, not from documentation.
       </p>
-      <div class="install install-all">
+      <div class="install install-all panel" data-fig="fig. 00 — every plugin">
         <p class="install-label">Every plugin from one place</p>
         {command("/plugin marketplace add dhondooo/skills", "add the dhondooo skills catalogue")}
         {command(f"/plugin install landmines@{CATALOGUE}", "install landmines from the catalogue")}
@@ -135,7 +143,8 @@ def render(plugins):
 
   <footer class="colophon">
     <p>&copy; 2026 Dhondooo. MIT licensed. Free to use; if one helped and you feel like saying thanks, there's a
-      <a href="https://patreon.com/dhondooo">Patreon</a>. Entirely optional.</p>
+      <a href="https://patreon.com/dhondooo">Patreon</a>. Entirely optional.
+      Styled in <a href="https://themes.dhondooo.com/blueprint/">Blueprint</a>.</p>
   </footer>
 
   <script src="/app.js" defer></script>
